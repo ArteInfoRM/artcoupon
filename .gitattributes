@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.gif binary
+*.png binary
+/config*.xml export-ignore
+/.gitattributes export-ignore
+/.keep export-ignore
+/sbom.cdx.json export-ignore
+/.gitignore export-ignore
+/dist export-ignore

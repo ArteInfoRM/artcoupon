@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>artcoupon - README</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --text: #1f2933;
+            --muted: #5f6b7a;
+            --border: #d8dee6;
+            --panel: #f6f8fa;
+            --accent: #0b7285;
+        }
+        body {
+            margin: 0;
+            background: #fff;
+            color: var(--text);
+            font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+        }
+        main {
+            max-width: 1040px;
+            margin: 0 auto;
+            padding: 32px 24px 56px;
+        }
+        h1, h2, h3, h4 {
+            line-height: 1.25;
+            margin: 1.8em 0 .6em;
+        }
+        h1 {
+            margin-top: 0;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border);
+            font-size: 2rem;
+        }
+        h2 {
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+            font-size: 1.45rem;
+        }
+        h3 {
+            font-size: 1.18rem;
+        }
+        p {
+            margin: .7em 0;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        blockquote {
+            margin: 1em 0;
+            padding: .7em 1em;
+            color: var(--muted);
+            border-left: 4px solid var(--border);
+            background: var(--panel);
+        }
+        code {
+            padding: .15em .35em;
+            border-radius: 4px;
+            background: var(--panel);
+            font-family: Consolas, Monaco, "Courier New", monospace;
+            font-size: .92em;
+        }
+        pre {
+            overflow: auto;
+            padding: 14px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            background: var(--panel);
+        }
+        pre code {
+            padding: 0;
+            background: transparent;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1em 0;
+        }
+        th, td {
+            padding: 8px 10px;
+            border: 1px solid var(--border);
+            vertical-align: top;
+        }
+        th {
+            background: var(--panel);
+            text-align: left;
+        }
+        ul, ol {
+            padding-left: 1.5em;
+        }
+        hr {
+            border: 0;
+            border-top: 1px solid var(--border);
+            margin: 2em 0;
+        }
+        .generated-note {
+            margin-bottom: 24px;
+            padding: 10px 12px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            background: var(--panel);
+            color: var(--muted);
+            font-size: .92em;
+        }
+    </style>
+</head>
+<body>
+<main>
+    <div class="generated-note">Generated from the Markdown source included with the module.</div>
+<h1>Art Coupon</h1>
+<p>Art Coupon by Tecnoacquisti.com® maintains the native combination restrictions for matching cart rules. The module uses the existing PrestaShop database and creates no tables.</p>
+<h2>Configuration and operation</h2>
+<p>PrestaShop manages voucher activation. Choose Disabled, Only coupons matching a prefix (default), or All coupons. The default list is <code>SP, FLW, FID, description:ABD</code>. Bare entries match code prefixes. Entries beginning with <code>description:</code> match description prefixes. Separate entries with commas. In prefix mode the cron accepts an extra code prefix for a single run, or uses the saved list when the parameter is omitted or set to <code>code=none</code>. All coupons includes automatic rules with an empty code. Disabled skips subsequent processing. Saving this installation-wide policy does not run the job or restore combinations previously removed. Existing database collation determines case sensitivity.</p>
+<p>The maintenance job acts across the installation, including shared rules. The historical <code>id_shop</code> URL parameter does not limit its changes. Back up the cart rule and combination tables before enabling the job. Restoring deleted combinations requires a backup. Uninstalling removes the module registration; it does not restore previous links.</p>
+<h2>Saving a cart rule</h2>
+<p>After creating or editing a cart rule in the legacy back office or the PrestaShop 9.2 Discounts form, the module checks the saved ID against the saved policy. A match sets the restriction and clears both directions of its combination links after the platform has saved the associations. An unrelated coupon keeps its native settings. Changing a code or description so that it stops matching does not reconstruct previously removed links.</p>
+<p>The optional scheduler prefix applies to that invocation only. Use the job to reconcile existing rules, imports and links recreated by other operations. In the native cart validation, the pairwise restriction applies when both vouchers have their restriction enabled. PrestaShop 9.2 can also apply its discount-type compatibility settings.</p>
+<h2>Updating an existing schedule</h2>
+<p>Copy the native module-controller URL from the authorized back office into each schedule. Replace any schedule that calls the retired artcoupon-coupon.php script with this controller URL. Send the request over HTTPS. Prefer a Bearer authorization header for authentication. The displayed URL also works. Use only a prefix of 1–254 letters, digits, spaces, periods, underscores or hyphens, containing at least one non-space character. The response is plain text. A rejected request returns HTTP 400 or 403 and a database failure returns HTTP 500.</p>
+<h2>Verified environments</h2>
+<p>Development checks covered PrestaShop 1.7.8.x (1.7.8.11 with PHP 7.4.33), PrestaShop 8.x (8.2.5 with PHP 8.1.34) and PrestaShop 9.x (9.2.1 with PHP 8.5.12). Supported series: PrestaShop 1.7.8.x / 8.x / 9.x. These checks covered the mounted module source. See SECURITY.md for reporting and support contacts, THIRD-PARTY-NOTICES.md for dependencies, and LICENSE for the MIT terms.</p>
+
+</main>
+</body>
+</html>

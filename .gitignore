@@ -1,0 +1,4 @@
+/dist/
+*.zip
+/config*.xml
+/.keep

@@ -1,0 +1,80 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:ad57940e-d05e-405e-9f2f-eb0fd590c6d2",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "artcoupon-reviewed",
+      "name": "artcoupon",
+      "version": "1.2.0",
+      "publisher": "Arte e Informatica",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Cart rule maintenance module with native scheduler and save hooks."
+    }
+  },
+  "components": [
+    {
+      "type": "framework",
+      "bom-ref": "prestashop",
+      "name": "PrestaShop",
+      "scope": "required",
+      "description": "Provided externally by the shop environment."
+    },
+    {
+      "type": "platform",
+      "bom-ref": "php",
+      "name": "PHP",
+      "scope": "required",
+      "description": "Provided externally by the shop environment."
+    },
+    {
+      "type": "library",
+      "bom-ref": "smarty",
+      "name": "Smarty",
+      "scope": "required",
+      "description": "Provided externally by the shop environment."
+    },
+    {
+      "type": "platform",
+      "bom-ref": "sql",
+      "name": "MySQL-compatible database",
+      "scope": "required",
+      "description": "Provided externally by the shop environment."
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "artcoupon-reviewed",
+      "dependsOn": [
+        "prestashop",
+        "php",
+        "smarty",
+        "sql"
+      ]
+    },
+    {
+      "ref": "prestashop",
+      "dependsOn": []
+    },
+    {
+      "ref": "php",
+      "dependsOn": []
+    },
+    {
+      "ref": "smarty",
+      "dependsOn": []
+    },
+    {
+      "ref": "sql",
+      "dependsOn": []
+    }
+  ]
+}

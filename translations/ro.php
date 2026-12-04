@@ -1,0 +1,37 @@
+<?php
+
+global $_MODULE;
+$_MODULE = [];
+$_MODULE['<{artcoupon}prestashop>artcoupon_d708564b1b4c28c4662d487f21b545c3'] = 'Art Coupon – Reguli de cumulare a cupoanelor';
+$_MODULE['<{artcoupon}prestashop>artcoupon_ec8fbfa1ceca81c8d1e34285dcc78db8'] = 'Aplică restricții de cumulare regulilor de coș care îndeplinesc criteriile.';
+$_MODULE['<{artcoupon}prestashop>artcoupon_a90e69e0c34a0f5858d7d494e3b713c7'] = 'Acces refuzat.';
+$_MODULE['<{artcoupon}prestashop>artcoupon_9a7e58ee13cb727cb7c4acc68f4cafe5'] = 'Setările au fost salvate.';
+$_MODULE['<{artcoupon}prestashop>artcoupon_3d2786795025df47b2b535c15ae71234'] = 'Setările nu au putut fi salvate.';
+$_MODULE['<{artcoupon}prestashop>artcoupon_e903beb395c2f2c6499e5a9ce1d1df85'] = 'Verificați modul și prefixele separate prin virgulă. Fiecare prefix trebuie să conțină între 1 și 254 de caractere. Sunt permise litere, cifre, spații, puncte, liniuțe de subliniere și cratime.';
+$_MODULE['<{artcoupon}prestashop>configure_footer_948a2e3548aaf7f9941a3192fa607d51'] = 'Credite';
+$_MODULE['<{artcoupon}prestashop>configure_footer_243c4b529039ab11646d72ceaa527204'] = 'Oferim soluții personalizate pentru a vă ajuta să vă dezvoltați afacerea online.';
+$_MODULE['<{artcoupon}prestashop>configure_footer_2434b895cd68fd06b5db048941cc503a'] = 'Tecnoacquisti.com® ajută companiile să își vândă produsele online cu ajutorul unor sisteme moderne și fiabile.';
+$_MODULE['<{artcoupon}prestashop>configure_footer_a5f6a10f502bb0f907fd64ab0990a522'] = 'În calitate de partener PrestaShop, dezvoltăm module, servicii și soluții pentru nevoile dumneavoastră de vânzare online.';
+$_MODULE['<{artcoupon}prestashop>configure_footer_f32af624cf9b69880166c492757ea91c'] = 'Module PrestaShop';
+$_MODULE['<{artcoupon}prestashop>configure_footer_1741ec6ed69cf571adac9eeb641c4f87'] = 'Asistență';
+$_MODULE['<{artcoupon}prestashop>configure_footer_04a14c4bfab97f16089cde138d3b9476'] = 'Verificarea magazinului';
+$_MODULE['<{artcoupon}prestashop>configure_footer_affa9089ac0a7a008631522d445df967'] = 'Găzduire PrestaShop';
+$_MODULE['<{artcoupon}prestashop>configure_footer_55b51ea21e6241ab6bdc55ee45fa1be2'] = 'Tecnoacquisti.com® este o marcă înregistrată a companiei Arte e Informatica.';
+$_MODULE['<{artcoupon}prestashop>configure_header_9357ba11a5c0a4ab5061f583fe3fd0a0'] = 'Deschideți README';
+$_MODULE['<{artcoupon}prestashop>configure_header_05b272ea1bfa86d340a969a6960ef010'] = 'Deschideți istoricul modificărilor';
+$_MODULE['<{artcoupon}prestashop>cron_184c122cd19a0101cb29a2317af2eb5d'] = 'Reguli de cumulare a cupoanelor';
+$_MODULE['<{artcoupon}prestashop>cron_95006e3893404ce5d9188f688109132f'] = 'Aplicarea restricțiilor de cumulare';
+$_MODULE['<{artcoupon}prestashop>cron_b9f5c797ebbf55adccdd8539a65a0241'] = 'Dezactivată';
+$_MODULE['<{artcoupon}prestashop>cron_3bd3ea86ffb627074120bb82e16938c8'] = 'Doar cupoanele care corespund unui prefix';
+$_MODULE['<{artcoupon}prestashop>cron_77a3d6ad524c08a8cdfc61a33ce52d7f'] = 'Toate cupoanele';
+$_MODULE['<{artcoupon}prestashop>cron_415c0c41e8933493d92c121e1476de6b'] = 'Prefixe';
+$_MODULE['<{artcoupon}prestashop>cron_42e4d6c5b09a96b331b1ac0edc220989'] = 'Separați prefixele codurilor prin virgulă. Folosiți description:ABD pentru a selecta descrierile care încep cu ABD. Prefixele se folosesc doar în modul de filtrare după prefix.';
+$_MODULE['<{artcoupon}prestashop>cron_af13ef86947aa7bf7897b2e84db6d8a0'] = 'Această setare se aplică tuturor magazinelor și intră în vigoare la următoarea salvare a unui cupon sau la următoarea execuție programată. Opțiunea „Toate cupoanele” include și regulile automate de coș fără cod.';
+$_MODULE['<{artcoupon}prestashop>cron_c9cc8cce247e49bae79f15173ce97354'] = 'Salvați';
+$_MODULE['<{artcoupon}prestashop>cron_cbe24014658069a4b72d1d6a9d4ae437'] = 'Actualizarea programată a cupoanelor';
+$_MODULE['<{artcoupon}prestashop>cron_06934d79a7f46b52f0def8e42851bd7e'] = 'Această sarcină modifică regulile de coș care îndeplinesc criteriile în întreaga instalare, inclusiv regulile comune mai multor magazine. Păstrați adresa URL confidențială.';
+$_MODULE['<{artcoupon}prestashop>cron_0ee80c26200aac48102c0225f716a262'] = 'Adresa URL a sarcinii cron';
+$_MODULE['<{artcoupon}prestashop>cron_9de711d6eb379d46caa26e86cdafa0e9'] = 'Copiați adresa URL';
+$_MODULE['<{artcoupon}prestashop>cron_ca901f92103f12ff1731cc67fac93881'] = 'Adresa URL a fost copiată.';
+$_MODULE['<{artcoupon}prestashop>cron_567714051b17cb5c4f0c65678ddbaa25'] = 'Adresa URL a fost selectată. Folosiți comanda de copiere de pe dispozitiv.';
+$_MODULE['<{artcoupon}prestashop>cron_83971a278dec61a8568740a82be28552'] = 'Sarcina cron folosește modul salvat. În modul de filtrare după prefix, parametrul opțional code permite adăugarea unui prefix de cod pentru o singură execuție. Se elimină combinațiile existente ale regulilor care îndeplinesc criteriile.';

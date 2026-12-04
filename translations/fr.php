@@ -1,0 +1,37 @@
+<?php
+
+global $_MODULE;
+$_MODULE = [];
+$_MODULE['<{artcoupon}prestashop>artcoupon_d708564b1b4c28c4662d487f21b545c3'] = 'Art Coupon – Règles de cumul des bons de réduction';
+$_MODULE['<{artcoupon}prestashop>artcoupon_ec8fbfa1ceca81c8d1e34285dcc78db8'] = 'Applique des restrictions de cumul aux règles panier qui répondent aux critères.';
+$_MODULE['<{artcoupon}prestashop>artcoupon_a90e69e0c34a0f5858d7d494e3b713c7'] = 'Accès refusé.';
+$_MODULE['<{artcoupon}prestashop>artcoupon_9a7e58ee13cb727cb7c4acc68f4cafe5'] = 'Paramètres enregistrés.';
+$_MODULE['<{artcoupon}prestashop>artcoupon_3d2786795025df47b2b535c15ae71234'] = 'Impossible d’enregistrer les paramètres.';
+$_MODULE['<{artcoupon}prestashop>artcoupon_e903beb395c2f2c6499e5a9ce1d1df85'] = 'Vérifiez le mode et les préfixes séparés par des virgules. Chaque préfixe doit contenir de 1 à 254 caractères parmi les lettres, chiffres, espaces, points, tirets bas et traits d’union.';
+$_MODULE['<{artcoupon}prestashop>configure_footer_948a2e3548aaf7f9941a3192fa607d51'] = 'Crédits';
+$_MODULE['<{artcoupon}prestashop>configure_footer_243c4b529039ab11646d72ceaa527204'] = 'Nous proposons des solutions sur mesure pour vous aider à développer votre activité en ligne.';
+$_MODULE['<{artcoupon}prestashop>configure_footer_2434b895cd68fd06b5db048941cc503a'] = 'Tecnoacquisti.com® aide les entreprises à vendre leurs produits en ligne grâce à des systèmes modernes et fiables.';
+$_MODULE['<{artcoupon}prestashop>configure_footer_a5f6a10f502bb0f907fd64ab0990a522'] = 'Partenaire de PrestaShop, nous développons des modules, des services et des solutions adaptés à vos besoins de vente en ligne.';
+$_MODULE['<{artcoupon}prestashop>configure_footer_f32af624cf9b69880166c492757ea91c'] = 'Modules PrestaShop';
+$_MODULE['<{artcoupon}prestashop>configure_footer_1741ec6ed69cf571adac9eeb641c4f87'] = 'Assistance';
+$_MODULE['<{artcoupon}prestashop>configure_footer_04a14c4bfab97f16089cde138d3b9476'] = 'Audit de boutique';
+$_MODULE['<{artcoupon}prestashop>configure_footer_affa9089ac0a7a008631522d445df967'] = 'Hébergement PrestaShop';
+$_MODULE['<{artcoupon}prestashop>configure_footer_55b51ea21e6241ab6bdc55ee45fa1be2'] = 'Tecnoacquisti.com® est une marque déposée d’Arte e Informatica.';
+$_MODULE['<{artcoupon}prestashop>configure_header_9357ba11a5c0a4ab5061f583fe3fd0a0'] = 'Ouvrir le README';
+$_MODULE['<{artcoupon}prestashop>configure_header_05b272ea1bfa86d340a969a6960ef010'] = 'Consulter le journal des modifications';
+$_MODULE['<{artcoupon}prestashop>cron_184c122cd19a0101cb29a2317af2eb5d'] = 'Règles de cumul des bons de réduction';
+$_MODULE['<{artcoupon}prestashop>cron_95006e3893404ce5d9188f688109132f'] = 'Appliquer les restrictions de cumul';
+$_MODULE['<{artcoupon}prestashop>cron_b9f5c797ebbf55adccdd8539a65a0241'] = 'Désactivé';
+$_MODULE['<{artcoupon}prestashop>cron_3bd3ea86ffb627074120bb82e16938c8'] = 'Uniquement les bons correspondant à un préfixe';
+$_MODULE['<{artcoupon}prestashop>cron_77a3d6ad524c08a8cdfc61a33ce52d7f'] = 'Tous les bons';
+$_MODULE['<{artcoupon}prestashop>cron_415c0c41e8933493d92c121e1476de6b'] = 'Préfixes';
+$_MODULE['<{artcoupon}prestashop>cron_42e4d6c5b09a96b331b1ac0edc220989'] = 'Séparez les préfixes des codes par des virgules. Utilisez description:ABD pour sélectionner les descriptions qui commencent par ABD. Les préfixes s’appliquent uniquement en mode préfixes.';
+$_MODULE['<{artcoupon}prestashop>cron_af13ef86947aa7bf7897b2e84db6d8a0'] = 'Ce réglage s’applique à toutes les boutiques, dès le prochain enregistrement d’un bon ou la prochaine exécution de la tâche planifiée. « Tous les bons » inclut les règles panier automatiques sans code.';
+$_MODULE['<{artcoupon}prestashop>cron_c9cc8cce247e49bae79f15173ce97354'] = 'Enregistrer';
+$_MODULE['<{artcoupon}prestashop>cron_cbe24014658069a4b72d1d6a9d4ae437'] = 'Mise à jour planifiée des bons';
+$_MODULE['<{artcoupon}prestashop>cron_06934d79a7f46b52f0def8e42851bd7e'] = 'Cette tâche modifie les règles panier répondant aux critères dans toute l’installation, y compris les règles partagées. Gardez cette URL confidentielle.';
+$_MODULE['<{artcoupon}prestashop>cron_0ee80c26200aac48102c0225f716a262'] = 'URL de la tâche cron';
+$_MODULE['<{artcoupon}prestashop>cron_9de711d6eb379d46caa26e86cdafa0e9'] = 'Copier l’URL';
+$_MODULE['<{artcoupon}prestashop>cron_ca901f92103f12ff1731cc67fac93881'] = 'URL copiée.';
+$_MODULE['<{artcoupon}prestashop>cron_567714051b17cb5c4f0c65678ddbaa25'] = 'URL sélectionnée. Utilisez la commande de copie de votre appareil.';
+$_MODULE['<{artcoupon}prestashop>cron_83971a278dec61a8568740a82be28552'] = 'La tâche cron utilise le mode enregistré. En mode préfixes, le paramètre facultatif code permet d’ajouter un préfixe de code pour une seule exécution. Les combinaisons existantes des règles répondant aux critères sont supprimées.';

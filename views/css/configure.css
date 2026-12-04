@@ -1,0 +1,140 @@
+/* Adapted from Art Blog Creator. Copyright Arte e Informatica. AFL-3.0. */
+.artcoupon-admin-header,
+.artcoupon-admin-footer {
+    margin-bottom: 16px;
+}
+
+.artcoupon-admin-header {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    justify-content: space-between;
+}
+
+.artcoupon-admin-header-main {
+    align-items: center;
+    display: flex;
+    gap: 18px;
+    min-width: 0;
+}
+
+.artcoupon-admin-logo {
+    display: block;
+    height: auto;
+    width: 72px;
+}
+
+.artcoupon-admin-title h2 {
+    font-size: 22px;
+    margin: 0 0 6px;
+}
+
+.artcoupon-admin-title p {
+    color: #5f6468;
+    margin: 0 0 8px;
+    max-width: 680px;
+}
+
+.artcoupon-admin-header-actions,
+.artcoupon-admin-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.artcoupon-admin-footer {
+    margin-top: 16px;
+}
+
+.artcoupon-admin-footer-body {
+    align-items: flex-start;
+    display: flex;
+    gap: 24px;
+    justify-content: space-between;
+}
+
+.artcoupon-admin-footer-copy {
+    flex: 1 1 auto;
+    min-width: 0;
+    order: 1;
+}
+
+.artcoupon-admin-footer-copy h4 {
+    margin-top: 0;
+}
+
+.artcoupon-admin-footer-links {
+    align-items: center;
+}
+
+.artcoupon-admin-footer-legal {
+    color: #5f6468;
+    margin-bottom: 0;
+}
+
+.artcoupon-admin-footer-logo-link {
+    flex: 0 0 auto;
+    margin-left: auto;
+    order: 2;
+}
+
+.artcoupon-admin-footer-logo {
+    display: block;
+    height: auto;
+    max-width: 350px;
+    width: 350px;
+}
+
+@media (max-width: 767px) {
+    .artcoupon-admin-header,
+    .artcoupon-admin-header-main,
+    .artcoupon-admin-footer-body {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .artcoupon-admin-logo {
+        max-width: 100%;
+    }
+
+    .artcoupon-admin-footer-copy,
+    .artcoupon-admin-footer-logo-link {
+        order: initial;
+    }
+
+    .artcoupon-admin-footer-logo-link {
+        max-width: 100%;
+        margin-left: 0;
+    }
+
+    .artcoupon-admin-footer-logo {
+        max-width: 100%;
+    }
+
+}
+
+
+#artcoupon-mode {
+    display: block;
+    width: auto;
+    max-width: 100%;
+}
+
+.artcoupon-save-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 16px;
+}
+
+.artcoupon-cron-copy {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.artcoupon-cron-copy input {
+    flex: 1 1 18em;
+    min-width: 0;
+}
